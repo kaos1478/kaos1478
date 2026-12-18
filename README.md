@@ -1,46 +1,35 @@
-## Who am I?
-I'am a full-stack developer currently focused in front, a blockchain enthusiast, passionate about trying to make impossible come true.
+# Hi, I'm Bruno Henrique 👋
 
-## Academic
-- Computer Science (Bachelor degree) [UNIP - Bauru/SP]
-- Information Technology (Technical) [Escola Técnica Estadual - Ibitinga/SP]
+Specialist Software Engineer from São Paulo, Brazil, with 9+ years building for the web.
+Today I work mostly on back-end and platform: workflow orchestration with Camunda, cloud
+on AWS and Azure, data and integrations. Underneath that is a strong front-end background
+(React, Next.js, TypeScript), and outside my main role I build interactive 3D for the web
+(Three.js, GLSL) and Web3 applications.
 
-## Experience
-- CSS
-- CSS in JS
-- HTML
-- Java
-- JavaScript
-- Jest
-- NextJS
-- PHP
-- PL/SQL
-- Python
-- React
-- SCSS
-- Solidity
-- TypeScript
-- Three.JS
+🌐 **Portfolio:** [brunohenriqueweb.com](https://www.brunohenriqueweb.com)
+💼 **LinkedIn:** [linkedin.com/in/brunohenrique070994](https://www.linkedin.com/in/brunohenrique070994/)
 
-## Language
-Lang | level
---- | ---
-Portuguese | Fluent/Native
-English | Advanced
-Spanish | Begginer
+## Tech
 
+**Back-end & Integrations:** Node.js · REST APIs · Camunda/BPMN · DocuSign · Clicksign<br>
+**Cloud & DevOps:** AWS · Azure · Terraform · Bicep · Docker · Rundeck · Shell (Linux/Windows)<br>
+**Data:** PostgreSQL · SQL Server · PL/SQL<br>
+**Front-end:** React · Next.js · TypeScript · JavaScript · HTML · CSS/SCSS<br>
+**3D & Graphics:** Three.js · React Three Fiber · GLSL · WebGL<br>
+**Web3:** Solidity · smart contracts · multi-chain DApps<br>
+**Also worked with:** PHP · Python · Java · Jest
 
-<!--
-**kaos1478/kaos1478** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Selected projects
 
-Here are some ideas to get you started:
+- **[SelfEscrow](https://autoescrow.vercel.app/LastEscrows)** ([code](https://github.com/kaos1478/autoescrow-frontend)): decentralized escrow DApp on Ethereum, BNB Chain and Polygon (project owner).
+- **[SwapMatic](https://swapmatic-frontend.vercel.app/)** ([code](https://github.com/swapmatic/swapmatic-frontend)): DEX swap aggregator front-end.
+- **[Portfolio](https://www.brunohenriqueweb.com)**: interactive 3D sculpture built with React Three Fiber and custom shaders.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+
+- B.Sc. Computer Science, UNIP
+- IT Technician, ETEC Ibitinga
+
+## Languages
+
+Portuguese (native) · English (advanced) · Spanish (basic)
